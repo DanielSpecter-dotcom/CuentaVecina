@@ -147,7 +147,7 @@ export function Notificaciones() {
         <>
           {/* Celular: hoja inferior con fondo oscurecido. */}
           <div aria-hidden="true" className="fixed inset-0 z-40 bg-tinta/60 sm:hidden" onClick={() => setAbierta(false)} />
-          <div className="fixed inset-x-0 bottom-0 z-50 flex max-h-[85dvh] flex-col rounded-t-3xl border border-papel-borde bg-papel pb-[env(safe-area-inset-bottom)] text-left shadow-xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-0 sm:mt-2 sm:max-h-none sm:w-[22rem] sm:rounded-2xl sm:pb-0">
+          <div className="fixed inset-x-0 bottom-0 z-50 flex max-h-[85dvh] flex-col rounded-t-3xl border border-papel-borde bg-papel pb-[env(safe-area-inset-bottom)] text-left shadow-xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-0 sm:mt-2 sm:max-h-none sm:w-88 sm:rounded-2xl sm:pb-0">
           <div aria-hidden="true" className="mx-auto mt-2 h-1.5 w-10 shrink-0 rounded-full bg-papel-borde sm:hidden" />
           <div className="flex items-center justify-between gap-2 border-b border-papel-borde px-4 py-2">
             <h2 className="text-lg font-bold">Notificaciones</h2>

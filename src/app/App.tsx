@@ -32,7 +32,7 @@ function SinAcceso() {
   const { cerrarSesion } = useAuth()
   return (
     <main className="cuaderno flex min-h-screen flex-col items-center justify-center gap-4 py-10 pr-4 pl-15 text-center">
-      <p aria-hidden="true" className="-rotate-[4deg] rounded-xl border-2 border-vencido bg-white px-4 py-2 font-display text-2xl font-extrabold tracking-[0.12em] text-vencido">
+      <p aria-hidden="true" className="rotate-[-4deg] rounded-xl border-2 border-vencido bg-white px-4 py-2 font-display text-2xl font-extrabold tracking-[0.12em] text-vencido">
         SIN ACCESO
       </p>
       <h1 className="text-2xl font-extrabold">Tu cuenta no tiene acceso</h1>

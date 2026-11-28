@@ -220,7 +220,7 @@ export default function Clientes() {
                         // El área de toque se amplía a 44 px sin mover el texto.
                         className="relative block font-bold underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-2.5 after:content-[''] hover:underline"
                       >
-                        <span className="block break-words">{c.nombre}</span>
+                        <span className="block wrap-break-word">{c.nombre}</span>
                       </Link>
                       <p className="truncate text-xs text-tinta-suave">
                         DNI {c.documento} {c.telefono && `· ${c.telefono}`}

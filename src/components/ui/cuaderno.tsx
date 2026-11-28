@@ -291,12 +291,12 @@ export function BarraAccion({ children, className = '' }: { children: ReactNode;
 }
 
 export function Sticker({ children, className = 'bg-tinta text-resaltador' }: { children: ReactNode; className?: string }) {
-  return <span className={`inline-block w-fit -rotate-[1.5deg] self-start rounded-full px-3 py-1.5 text-[13px] font-bold ${className}`}>{children}</span>
+  return <span className={`inline-block w-fit rotate-[-1.5deg] self-start rounded-full px-3 py-1.5 text-[13px] font-bold ${className}`}>{children}</span>
 }
 
 export function SelloVencido({ children }: { children: ReactNode }) {
   return (
-    <div className="-rotate-[0.6deg] rounded-xl border-2 border-vencido bg-white p-3.5">
+    <div className="rotate-[-0.6deg] rounded-xl border-2 border-vencido bg-white p-3.5">
       <p className="text-xs font-bold tracking-[0.12em] text-vencido">VENCIDO</p>
       {children}
     </div>
