@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState, type SubmitEvent } from 'react'
-import { Alerta, Boton, Campo, Dato, Etiqueta, Modal, PieModal, Vacio } from '../../components/ui'
-import { formatearFecha } from '../../lib/fechas'
-import { adminUsuarios, mensajeError, supabase } from '../../lib/supabase'
+import { Alerta, Boton, Campo, Dato, Etiqueta, Modal, PieModal, Vacio } from '../../components/ui/ui'
+import { formatearFecha } from '../../utils/fechas'
+import { adminUsuarios, mensajeError, supabase } from '../../services/supabase'
 
 interface Solicitud {
   id: string

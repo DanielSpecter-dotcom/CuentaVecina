@@ -1,5 +1,5 @@
 import type { Venta } from '../types'
-import { pagoMesSiguiente } from './motorFinanciero'
+import { pagoMesSiguiente } from '../domain/motorFinanciero'
 
 /** Todos los montos de la app están en soles (S/). */
 const soles = new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN', minimumFractionDigits: 2 })

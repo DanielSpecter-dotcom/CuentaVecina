@@ -3,8 +3,8 @@
 import { useEffect, useState } from 'react'
 import { Check } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { supabase } from '../lib/supabase'
-import type { Rol } from '../types'
+import { supabase } from '../../services/supabase'
+import type { Rol } from '../../types'
 
 interface Paso {
   texto: string

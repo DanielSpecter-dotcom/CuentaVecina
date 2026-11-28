@@ -25,7 +25,7 @@
 //   · Prelación de pagos: mora → interés compensatorio → capital (estado_cuenta / registrar_pago).
 // ─────────────────────────────────────────────────────────────────────────────────────────────
 
-import { diffDias, fechaDelMes, sumarMeses } from './fechas'
+import { diffDias, fechaDelMes, sumarMeses } from '../utils/fechas'
 
 // ── §0 Convenciones ───────────────────────────────────────────────────────────────────────────
 

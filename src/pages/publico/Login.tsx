@@ -1,12 +1,12 @@
 import { Eye, EyeOff } from 'lucide-react'
 import { useEffect, useState, type SubmitEvent } from 'react'
 import { Link, Navigate } from 'react-router-dom'
-import { Sello } from '../components/cuaderno'
-import { Logo } from '../components/Layout'
-import { Alerta, Boton, Campo } from '../components/ui'
-import { useAuth } from '../context/AuthContext'
-import { mensajeError, supabase } from '../lib/supabase'
-import { INICIO_POR_ROL } from '../routes/ProtectedRoute'
+import { Sello } from '../../components/ui/cuaderno'
+import { Logo } from '../../components/layout/Layout'
+import { Alerta, Boton, Campo } from '../../components/ui/ui'
+import { useAuth } from '../../context/AuthContext'
+import { mensajeError, supabase } from '../../services/supabase'
+import { INICIO_POR_ROL } from '../../app/ProtectedRoute'
 
 export default function Login() {
   const { sesion, perfil, cargando, iniciarSesion } = useAuth()

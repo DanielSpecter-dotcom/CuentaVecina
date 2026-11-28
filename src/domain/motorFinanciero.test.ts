@@ -1,4 +1,4 @@
-// Pruebas del motor financiero (src/lib/motorFinanciero.ts), en el mismo orden que sus secciones:
+// Pruebas del motor financiero (src/domain/motorFinanciero.ts), en el mismo orden que sus secciones:
 // §0 redondeo · §1 tasas · §2 ciclo · §3 fin de mes · §4 cuotas · §5 mora.
 // Los valores esperados se calcularon de forma independiente (Python, Decimal de 40 dígitos).
 // Los "Juegos de datos" 1 y 2 son los del informe (enunciado, sección 6.d).
@@ -14,7 +14,7 @@ import {
   tasaEfectivaPeriodo,
   type CondicionesCredito,
 } from './motorFinanciero'
-import { textoCortePago } from './formato'
+import { textoCortePago } from '../utils/formato'
 
 const tea30: CondicionesCredito = {
   tasa: { tipo: 'EFECTIVA', valor: 30, periodoDias: 360 },

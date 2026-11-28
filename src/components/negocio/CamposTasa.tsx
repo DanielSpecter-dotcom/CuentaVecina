@@ -1,7 +1,7 @@
-import { aTasa, PERIODOS } from '../lib/codigos'
-import { tasaPct } from '../lib/formato'
-import { teaEquivalente } from '../lib/motorFinanciero'
-import { Campo } from './ui'
+import { aTasa, PERIODOS } from '../../domain/codigos'
+import { tasaPct } from '../../utils/formato'
+import { teaEquivalente } from '../../domain/motorFinanciero'
+import { Campo } from '../ui/ui'
 
 export interface ValorTasa {
   nominal: boolean

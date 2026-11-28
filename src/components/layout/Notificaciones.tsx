@@ -4,10 +4,10 @@
 import { AlarmClock, Bell, BellOff, BellRing, CircleAlert, CircleCheck, ClipboardList, Info, ReceiptText, ShoppingBag, type LucideIcon } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useAuth } from '../context/AuthContext'
-import { activarPush, desactivarPush, estadoPush, type EstadoPush } from '../lib/push'
-import { mensajeError, supabase } from '../lib/supabase'
-import type { Notificacion } from '../types'
+import { useAuth } from '../../context/AuthContext'
+import { activarPush, desactivarPush, estadoPush, type EstadoPush } from '../../services/push'
+import { mensajeError, supabase } from '../../services/supabase'
+import type { Notificacion } from '../../types'
 
 // Ícono y color por tipo de aviso (Lucide).
 const ICONO: Record<Notificacion['tipo'], { icono: LucideIcon; color: string }> = {

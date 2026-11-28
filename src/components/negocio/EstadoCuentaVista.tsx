@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react'
-import { formatearFecha } from '../lib/fechas'
-import { dinero } from '../lib/formato'
-import type { EstadoCuenta } from '../types'
-import { Hoja, MargenFecha, Renglon, RenglonTitulo, RenglonTotal } from './cuaderno'
-import { Dato, Etiqueta } from './ui'
+import { formatearFecha } from '../../utils/fechas'
+import { dinero } from '../../utils/formato'
+import type { EstadoCuenta } from '../../types'
+import { Hoja, MargenFecha, Renglon, RenglonTitulo, RenglonTotal } from '../ui/cuaderno'
+import { Dato, Etiqueta } from '../ui/ui'
 
 /** Ítems del período en renglones de cuaderno (incluye el renglón de mora). La usan Cobranza y Mi cuenta en el celular. */
 export function HojaEstadoCuenta({ ec, titulo, subtitulo, className = '' }: { ec: EstadoCuenta; titulo: ReactNode; subtitulo?: ReactNode; className?: string }) {

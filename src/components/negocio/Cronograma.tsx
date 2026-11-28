@@ -1,8 +1,8 @@
-import { formatearFecha } from '../lib/fechas'
-import { dinero } from '../lib/formato'
-import type { FilaCronograma } from '../lib/motorFinanciero'
-import { Hoja, MargenFecha, Renglon, RenglonTotal } from './cuaderno'
-import { Etiqueta } from './ui'
+import { formatearFecha } from '../../utils/fechas'
+import { dinero } from '../../utils/formato'
+import type { FilaCronograma } from '../../domain/motorFinanciero'
+import { Hoja, MargenFecha, Renglon, RenglonTotal } from '../ui/cuaderno'
+import { Etiqueta } from '../ui/ui'
 
 type FilaCrono = FilaCronograma & { estado?: 'pendiente' | 'pagado' }
 

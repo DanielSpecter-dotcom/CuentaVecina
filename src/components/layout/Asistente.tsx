@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type SubmitEvent } from 'react'
 import { X } from 'lucide-react'
-import { invocar, mensajeError } from '../lib/supabase'
-import { Boton } from './ui'
+import { invocar, mensajeError } from '../../services/supabase'
+import { Boton } from '../ui/ui'
 
 interface Mensaje {
   role: 'user' | 'assistant'

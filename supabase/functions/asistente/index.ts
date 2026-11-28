@@ -20,7 +20,7 @@ function hoyLima(): string {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Lima' }).format(new Date())
 }
 
-// Mismo contenido que src/pages/Ayuda.tsx: si cambia uno, actualizar el otro.
+// Mismo contenido que src/pages/compartido/Ayuda.tsx: si cambia uno, actualizar el otro.
 const AYUDA = `
 - Mes de pago: cada cliente tiene un día de corte y un día de pago. Las compras hechas hasta la fecha y hora de corte entran a ese corte; las posteriores pasan al corte del mes siguiente. El pago vence el día de pago del mismo mes del corte o, si el día de pago es menor o igual al de corte (p. ej. corte 10 y pago 5), en el mes siguiente. Al cerrarse el corte, el sistema genera el listado de pago de cada cliente y se lo avisa (también a la tienda).
 - Intereses de una compra a fin de mes: tasa pactada (nominal o efectiva) por los días entre la compra y la fecha de pago. Interés = Capital × TEP, TEP = tasa efectiva para esos días. Año comercial de 360 días.

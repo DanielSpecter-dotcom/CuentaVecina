@@ -1,12 +1,12 @@
 import { CircleHelp, Ellipsis, HandCoins, House, Inbox, Landmark, LogOut, MessageCircle, Package, Plus, Store, UserCog, Users, Wallet, type LucideIcon } from 'lucide-react'
 import { Fragment, Suspense, useState, type ReactNode } from 'react'
 import { Navigate, NavLink, Outlet, useLocation } from 'react-router-dom'
-import { useAuth } from '../context/AuthContext'
-import type { Rol } from '../types'
+import { useAuth } from '../../context/AuthContext'
+import type { Rol } from '../../types'
 import { Asistente } from './Asistente'
-import { Avatar } from './cuaderno'
+import { Avatar } from '../ui/cuaderno'
 import { Notificaciones } from './Notificaciones'
-import { Boton, Cargando, Modal } from './ui'
+import { Boton, Cargando, Modal } from '../ui/ui'
 
 const MENU: Record<Rol, { a: string; texto: string }[]> = {
   admin_sistema: [
