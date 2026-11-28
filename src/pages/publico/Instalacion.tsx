@@ -2,10 +2,10 @@
 // Solo está disponible mientras no exista ninguno (lo valida la Edge Function admin-usuarios).
 import { useEffect, useState, type SubmitEvent } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Logo } from '../components/Layout'
-import { Alerta, Boton, Campo } from '../components/ui'
-import { useAuth } from '../context/AuthContext'
-import { adminUsuarios, mensajeError, supabase } from '../lib/supabase'
+import { Logo } from '../../components/layout/Layout'
+import { Alerta, Boton, Campo } from '../../components/ui/ui'
+import { useAuth } from '../../context/AuthContext'
+import { adminUsuarios, mensajeError, supabase } from '../../services/supabase'
 
 export default function Instalacion() {
   const { iniciarSesion } = useAuth()

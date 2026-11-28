@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState, type SubmitEvent } from 'react'
 import { Plus } from 'lucide-react'
-import { PrimerosPasos } from '../../components/PrimerosPasos'
-import { Alerta, Boton, Campo, Dato, Etiqueta, Modal, PieModal, Tarjeta, Vacio } from '../../components/ui'
-import { formatearFecha } from '../../lib/fechas'
-import { adminUsuarios, mensajeError, supabase } from '../../lib/supabase'
+import { PrimerosPasos } from '../../components/negocio/PrimerosPasos'
+import { Alerta, Boton, Campo, Dato, Etiqueta, Modal, PieModal, Tarjeta, Vacio } from '../../components/ui/ui'
+import { formatearFecha } from '../../utils/fechas'
+import { adminUsuarios, mensajeError, supabase } from '../../services/supabase'
 import type { Perfil, Tienda } from '../../types'
 
 const tiendaVacia = { nombre_comercial: '', ruc: '', giro: 'Bodega', direccion: '', telefono: '', correo: '', hora_corte: '23:59:59' }

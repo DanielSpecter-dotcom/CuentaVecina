@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react'
 import { ChevronDown, ChevronRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { Chips, Hoja, MargenFecha, MontoGrande, Renglon, RenglonTitulo, RenglonTotal, SelloVencido } from '../../components/cuaderno'
-import { PrimerosPasos } from '../../components/PrimerosPasos'
-import { Alerta, Etiqueta, Tarjeta, Vacio } from '../../components/ui'
-import { formatearFecha, hoyLima } from '../../lib/fechas'
-import { dinero } from '../../lib/formato'
-import { r2 } from '../../lib/motorFinanciero'
-import { mensajeError, supabase } from '../../lib/supabase'
+import { Chips, Hoja, MargenFecha, MontoGrande, Renglon, RenglonTitulo, RenglonTotal, SelloVencido } from '../../components/ui/cuaderno'
+import { PrimerosPasos } from '../../components/negocio/PrimerosPasos'
+import { Alerta, Etiqueta, Tarjeta, Vacio } from '../../components/ui/ui'
+import { formatearFecha, hoyLima } from '../../utils/fechas'
+import { dinero } from '../../utils/formato'
+import { r2 } from '../../domain/motorFinanciero'
+import { mensajeError, supabase } from '../../services/supabase'
 
 interface ClienteMin {
   id: string

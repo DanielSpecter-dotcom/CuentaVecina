@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState, type SubmitEvent } from 'react'
 import { Plus } from 'lucide-react'
-import { Avatar } from '../../components/cuaderno'
-import { Alerta, Boton, Campo, Etiqueta, Modal, PieModal, Vacio } from '../../components/ui'
+import { Avatar } from '../../components/ui/cuaderno'
+import { Alerta, Boton, Campo, Etiqueta, Modal, PieModal, Vacio } from '../../components/ui/ui'
 import { useAuth } from '../../context/AuthContext'
-import { formatearFecha } from '../../lib/fechas'
-import { adminUsuarios, mensajeError, supabase } from '../../lib/supabase'
+import { formatearFecha } from '../../utils/fechas'
+import { adminUsuarios, mensajeError, supabase } from '../../services/supabase'
 import type { Perfil } from '../../types'
 
 type PerfilConFecha = Perfil & { created_at: string }

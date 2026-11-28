@@ -1,7 +1,7 @@
 import type { Session } from '@supabase/supabase-js'
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
-import { desactivarPush } from '../lib/push'
-import { supabase, usuarioAEmail } from '../lib/supabase'
+import { desactivarPush } from '../services/push'
+import { supabase, usuarioAEmail } from '../services/supabase'
 import type { Perfil, Tienda } from '../types'
 
 interface EstadoAuth {

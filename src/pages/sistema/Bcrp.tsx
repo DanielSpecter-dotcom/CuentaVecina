@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState, type SubmitEvent } from 'react'
-import { BarraAccion, Hoja, Renglon, Sello } from '../../components/cuaderno'
-import { Alerta, Boton, Campo, Etiqueta, Tarjeta, Vacio } from '../../components/ui'
-import { formatearFecha, hoyLima } from '../../lib/fechas'
-import { mensajeError, supabase } from '../../lib/supabase'
+import { BarraAccion, Hoja, Renglon, Sello } from '../../components/ui/cuaderno'
+import { Alerta, Boton, Campo, Etiqueta, Tarjeta, Vacio } from '../../components/ui/ui'
+import { formatearFecha, hoyLima } from '../../utils/fechas'
+import { mensajeError, supabase } from '../../services/supabase'
 
 interface Parametro {
   id: string

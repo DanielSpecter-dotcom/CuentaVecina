@@ -1,7 +1,7 @@
 import { CircleHelp } from 'lucide-react'
-import { Hoja, RenglonTitulo } from '../components/cuaderno'
-import { Formulas } from '../components/Formulas'
-import { Tarjeta } from '../components/ui'
+import { Hoja, RenglonTitulo } from '../../components/ui/cuaderno'
+import { Formulas } from '../../components/negocio/Formulas'
+import { Tarjeta } from '../../components/ui/ui'
 
 // Copiadas en supabase/functions/asistente/index.ts (AYUDA): si cambian aquí, actualizar allá.
 const PREGUNTAS = [
@@ -35,7 +35,7 @@ const PREGUNTAS = [
   },
 ]
 
-// Ruta para probar la app en vivo desde cero (también en docs/RUTA_DE_PRUEBA.md).
+// Ruta para probar la app en vivo desde cero (también en documentacion/RUTA_DE_PRUEBA.md).
 const RUTA = [
   { rol: 'Configuración inicial', pasos: ['En la pantalla de inicio de sesión, "Configurar CuentaVecina": se crea el administrador del sistema.'] },
   {

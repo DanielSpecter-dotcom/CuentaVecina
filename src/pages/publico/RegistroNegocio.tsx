@@ -1,9 +1,9 @@
 import { useState, type SubmitEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { BarraAccion, Chips, Paso } from '../components/cuaderno'
-import { Logo } from '../components/Layout'
-import { Alerta, Boton, Campo } from '../components/ui'
-import { mensajeError, supabase } from '../lib/supabase'
+import { BarraAccion, Chips, Paso } from '../../components/ui/cuaderno'
+import { Logo } from '../../components/layout/Layout'
+import { Alerta, Boton, Campo } from '../../components/ui/ui'
+import { mensajeError, supabase } from '../../services/supabase'
 
 const GIROS = ['Bodega', 'Minimarket', 'Panadería', 'Carnicería', 'Pollería', 'Pescadería', 'Frutería', 'Bazar', 'Licorería', 'Botica', 'Peluquería', 'Spa', 'Otro']
 

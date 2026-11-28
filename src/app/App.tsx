@@ -1,26 +1,26 @@
 import { lazy, Suspense, type ReactNode } from 'react'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
-import { Layout } from './components/Layout'
-import { Pwa } from './components/Pwa'
-import { Boton, Cargando } from './components/ui'
-import { AuthProvider, useAuth } from './context/AuthContext'
-import Login from './pages/Login'
+import { Layout } from '../components/layout/Layout'
+import { Pwa } from '../components/layout/Pwa'
+import { Boton, Cargando } from '../components/ui/ui'
+import { AuthProvider, useAuth } from '../context/AuthContext'
+import Login from '../pages/publico/Login'
 
 // División de código: cada rol descarga solo sus pantallas (todas quedan en el precache de la PWA).
-const Ayuda = lazy(() => import('./pages/Ayuda'))
-const Instalacion = lazy(() => import('./pages/Instalacion'))
-const RegistroNegocio = lazy(() => import('./pages/RegistroNegocio'))
-const MiCuenta = lazy(() => import('./pages/cliente/MiCuenta'))
-const Administradores = lazy(() => import('./pages/sistema/Administradores'))
-const Bcrp = lazy(() => import('./pages/sistema/Bcrp'))
-const Solicitudes = lazy(() => import('./pages/sistema/Solicitudes'))
-const Tiendas = lazy(() => import('./pages/sistema/Tiendas'))
-const Clientes = lazy(() => import('./pages/tienda/Clientes'))
-const Cobranza = lazy(() => import('./pages/tienda/Cobranza'))
-const Inicio = lazy(() => import('./pages/tienda/Inicio'))
-const NuevaVenta = lazy(() => import('./pages/tienda/NuevaVenta'))
-const Productos = lazy(() => import('./pages/tienda/Productos'))
-import { INICIO_POR_ROL, ProtectedRoute } from './routes/ProtectedRoute'
+const Ayuda = lazy(() => import('../pages/compartido/Ayuda'))
+const Instalacion = lazy(() => import('../pages/publico/Instalacion'))
+const RegistroNegocio = lazy(() => import('../pages/publico/RegistroNegocio'))
+const MiCuenta = lazy(() => import('../pages/cliente/MiCuenta'))
+const Administradores = lazy(() => import('../pages/sistema/Administradores'))
+const Bcrp = lazy(() => import('../pages/sistema/Bcrp'))
+const Solicitudes = lazy(() => import('../pages/sistema/Solicitudes'))
+const Tiendas = lazy(() => import('../pages/sistema/Tiendas'))
+const Clientes = lazy(() => import('../pages/tienda/Clientes'))
+const Cobranza = lazy(() => import('../pages/tienda/Cobranza'))
+const Inicio = lazy(() => import('../pages/tienda/Inicio'))
+const NuevaVenta = lazy(() => import('../pages/tienda/NuevaVenta'))
+const Productos = lazy(() => import('../pages/tienda/Productos'))
+import { INICIO_POR_ROL, ProtectedRoute } from './ProtectedRoute'
 
 function Raiz() {
   const { cargando, perfil } = useAuth()
@@ -32,7 +32,7 @@ function SinAcceso() {
   const { cerrarSesion } = useAuth()
   return (
     <main className="cuaderno flex min-h-screen flex-col items-center justify-center gap-4 py-10 pr-4 pl-15 text-center">
-      <p aria-hidden="true" className="-rotate-[4deg] rounded-xl border-2 border-vencido bg-white px-4 py-2 font-display text-2xl font-extrabold tracking-[0.12em] text-vencido">
+      <p aria-hidden="true" className="rotate-[-4deg] rounded-xl border-2 border-vencido bg-white px-4 py-2 font-display text-2xl font-extrabold tracking-[0.12em] text-vencido">
         SIN ACCESO
       </p>
       <h1 className="text-2xl font-extrabold">Tu cuenta no tiene acceso</h1>

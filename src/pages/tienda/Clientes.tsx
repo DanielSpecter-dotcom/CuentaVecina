@@ -1,14 +1,14 @@
 import { useCallback, useEffect, useState, type SubmitEvent } from 'react'
 import { Plus } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { CamposTasa, type ValorTasa } from '../../components/CamposTasa'
-import { Avatar, Paso } from '../../components/cuaderno'
-import { Alerta, Boton, Campo, Dato, Etiqueta, Modal, PieModal, Tarjeta, Vacio } from '../../components/ui'
+import { CamposTasa, type ValorTasa } from '../../components/negocio/CamposTasa'
+import { Avatar, Paso } from '../../components/ui/cuaderno'
+import { Alerta, Boton, Campo, Dato, Etiqueta, Modal, PieModal, Tarjeta, Vacio } from '../../components/ui/ui'
 import { useAuth } from '../../context/AuthContext'
-import { describirTasa, MONEDA_CREDITO } from '../../lib/codigos'
-import { dinero, textoCortePago } from '../../lib/formato'
-import { pagoMesSiguiente } from '../../lib/motorFinanciero'
-import { adminUsuarios, mensajeError, supabase } from '../../lib/supabase'
+import { describirTasa, MONEDA_CREDITO } from '../../domain/codigos'
+import { dinero, textoCortePago } from '../../utils/formato'
+import { pagoMesSiguiente } from '../../domain/motorFinanciero'
+import { adminUsuarios, mensajeError, supabase } from '../../services/supabase'
 import type { Cliente, Perfil } from '../../types'
 
 interface Form {
@@ -220,7 +220,7 @@ export default function Clientes() {
                         // El área de toque se amplía a 44 px sin mover el texto.
                         className="relative block font-bold underline-offset-4 after:absolute after:inset-x-0 after:-inset-y-2.5 after:content-[''] hover:underline"
                       >
-                        <span className="block break-words">{c.nombre}</span>
+                        <span className="block wrap-break-word">{c.nombre}</span>
                       </Link>
                       <p className="truncate text-xs text-tinta-suave">
                         DNI {c.documento} {c.telefono && `· ${c.telefono}`}

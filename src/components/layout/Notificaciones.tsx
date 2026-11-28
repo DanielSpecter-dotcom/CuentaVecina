@@ -4,10 +4,10 @@
 import { AlarmClock, Bell, BellOff, BellRing, CircleAlert, CircleCheck, ClipboardList, Info, ReceiptText, ShoppingBag, type LucideIcon } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useAuth } from '../context/AuthContext'
-import { activarPush, desactivarPush, estadoPush, type EstadoPush } from '../lib/push'
-import { mensajeError, supabase } from '../lib/supabase'
-import type { Notificacion } from '../types'
+import { useAuth } from '../../context/AuthContext'
+import { activarPush, desactivarPush, estadoPush, type EstadoPush } from '../../services/push'
+import { mensajeError, supabase } from '../../services/supabase'
+import type { Notificacion } from '../../types'
 
 // Ícono y color por tipo de aviso (Lucide).
 const ICONO: Record<Notificacion['tipo'], { icono: LucideIcon; color: string }> = {
@@ -147,7 +147,7 @@ export function Notificaciones() {
         <>
           {/* Celular: hoja inferior con fondo oscurecido. */}
           <div aria-hidden="true" className="fixed inset-0 z-40 bg-tinta/60 sm:hidden" onClick={() => setAbierta(false)} />
-          <div className="fixed inset-x-0 bottom-0 z-50 flex max-h-[85dvh] flex-col rounded-t-3xl border border-papel-borde bg-papel pb-[env(safe-area-inset-bottom)] text-left shadow-xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-0 sm:mt-2 sm:max-h-none sm:w-[22rem] sm:rounded-2xl sm:pb-0">
+          <div className="fixed inset-x-0 bottom-0 z-50 flex max-h-[85dvh] flex-col rounded-t-3xl border border-papel-borde bg-papel pb-[env(safe-area-inset-bottom)] text-left shadow-xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-0 sm:mt-2 sm:max-h-none sm:w-88 sm:rounded-2xl sm:pb-0">
           <div aria-hidden="true" className="mx-auto mt-2 h-1.5 w-10 shrink-0 rounded-full bg-papel-borde sm:hidden" />
           <div className="flex items-center justify-between gap-2 border-b border-papel-borde px-4 py-2">
             <h2 className="text-lg font-bold">Notificaciones</h2>

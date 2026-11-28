@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState, type SubmitEvent } from 'react'
 import { Plus } from 'lucide-react'
-import { Alerta, Boton, Campo, Etiqueta, Modal, PieModal, Tarjeta, Vacio } from '../../components/ui'
+import { Alerta, Boton, Campo, Etiqueta, Modal, PieModal, Tarjeta, Vacio } from '../../components/ui/ui'
 import { useAuth } from '../../context/AuthContext'
-import { dinero } from '../../lib/formato'
-import { mensajeError, supabase } from '../../lib/supabase'
+import { dinero } from '../../utils/formato'
+import { mensajeError, supabase } from '../../services/supabase'
 import type { Producto } from '../../types'
 
 const vacio = {

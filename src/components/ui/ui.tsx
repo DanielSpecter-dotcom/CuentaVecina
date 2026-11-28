@@ -178,7 +178,7 @@ export function Modal({ titulo, abierto, onCerrar, children, ancho = 'max-w-2xl'
 /** Pie fijo de un formulario dentro de Modal: los botones quedan siempre a la vista. Va como último hijo del form. */
 export function PieModal({ children }: { children: ReactNode }) {
   return (
-    <div className="sticky bottom-0 z-10 -mx-5 -mb-5 flex flex-wrap justify-end gap-2 border-t border-papel-borde bg-papel px-5 pt-3 pb-[calc(1rem+env(safe-area-inset-bottom))] [&>*]:flex-1 sm:[&>*]:flex-none">
+    <div className="sticky bottom-0 z-10 -mx-5 -mb-5 flex flex-wrap justify-end gap-2 border-t border-papel-borde bg-papel px-5 pt-3 pb-[calc(1rem+env(safe-area-inset-bottom))] *:flex-1 sm:*:flex-none">
       {children}
     </div>
   )
