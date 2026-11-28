@@ -299,10 +299,3 @@ Desde ahí todo se crea desde la app, sin correos: el admin del sistema da de al
 - **Auditoría:** cada INSERT/UPDATE/DELETE de las tablas de negocio queda en `auditoria` (quién, cuándo, antes/después).
 - **Interés moratorio:** tasa moratoria pactada, convertida a tasa efectiva para los días de atraso, sobre el total
   del período.
-
-## 10. Pendiente
-
-- Generar los tipos de la BD (`supabase gen types`) para tipar el cliente de Supabase.
-- Versionar el esquema base: la migración `001` (tablas) se aplicó desde el panel y no está en el repo.
-  Recuperarla con `supabase db pull` para que el proyecto se pueda reconstruir desde cero.
-- Configurar las llaves VAPID para activar los avisos push en el celular (sección 6).
